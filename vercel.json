@@ -1,0 +1,657 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/giving",
+      "destination": "/support/",
+      "permanent": true
+    },
+    {
+      "source": "/giving/",
+      "destination": "/support/",
+      "permanent": true
+    },
+    {
+      "source": "/sermons",
+      "destination": "/news/",
+      "permanent": true
+    },
+    {
+      "source": "/sermons/",
+      "destination": "/news/",
+      "permanent": true
+    },
+    {
+      "source": "/plan-a-visit",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/plan-a-visit/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home-2",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home-2/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home-3",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home-3/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cultural-memory-2",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cultural-memory-2/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/category/our-projects",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/category/our-projects/",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/category/ongoing-projects",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/category/ongoing-projects/",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/category/paths-of-memory",
+      "destination": "/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/category/paths-of-memory/",
+      "destination": "/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/category/guided-tours",
+      "destination": "/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/category/guided-tours/",
+      "destination": "/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/category/articles",
+      "destination": "/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/category/articles/",
+      "destination": "/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/category/news",
+      "destination": "/news/",
+      "permanent": true
+    },
+    {
+      "source": "/category/news/",
+      "destination": "/news/",
+      "permanent": true
+    },
+    {
+      "source": "/category/newsevents",
+      "destination": "/news/",
+      "permanent": true
+    },
+    {
+      "source": "/category/newsevents/",
+      "destination": "/news/",
+      "permanent": true
+    },
+    {
+      "source": "/category/events",
+      "destination": "/news/",
+      "permanent": true
+    },
+    {
+      "source": "/category/events/",
+      "destination": "/news/",
+      "permanent": true
+    },
+    {
+      "source": "/shop",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/shop/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cart",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cart/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/checkout",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/checkout/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/my-account",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/my-account/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/refund_returns",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/refund_returns/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/donor-dashboard",
+      "destination": "/support/",
+      "permanent": true
+    },
+    {
+      "source": "/donor-dashboard/",
+      "destination": "/support/",
+      "permanent": true
+    },
+    {
+      "source": "/donation-history",
+      "destination": "/support/",
+      "permanent": true
+    },
+    {
+      "source": "/donation-history/",
+      "destination": "/support/",
+      "permanent": true
+    },
+    {
+      "source": "/el/home-%ce%b5%ce%bb%ce%bb%ce%b7%ce%bd%ce%b9%ce%ba%ce%ac",
+      "destination": "/el/",
+      "permanent": true
+    },
+    {
+      "source": "/el/home-%ce%b5%ce%bb%ce%bb%ce%b7%ce%bd%ce%b9%ce%ba%ce%ac/",
+      "destination": "/el/",
+      "permanent": true
+    },
+    {
+      "source": "/el/sxetika-me-emas",
+      "destination": "/el/about/",
+      "permanent": true
+    },
+    {
+      "source": "/el/sxetika-me-emas/",
+      "destination": "/el/about/",
+      "permanent": true
+    },
+    {
+      "source": "/el/epikoinonia",
+      "destination": "/el/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/el/epikoinonia/",
+      "destination": "/el/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/el/stirixte-to-ergo-mas",
+      "destination": "/el/support/",
+      "permanent": true
+    },
+    {
+      "source": "/el/stirixte-to-ergo-mas/",
+      "destination": "/el/support/",
+      "permanent": true
+    },
+    {
+      "source": "/el/nea-kai-ekdiloseis",
+      "destination": "/el/news/",
+      "permanent": true
+    },
+    {
+      "source": "/el/nea-kai-ekdiloseis/",
+      "destination": "/el/news/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/ta-erga-mas",
+      "destination": "/el/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/ta-erga-mas/",
+      "destination": "/el/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/erga-se-exelixi",
+      "destination": "/el/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/erga-se-exelixi/",
+      "destination": "/el/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/monopatia-mnimis",
+      "destination": "/el/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/monopatia-mnimis/",
+      "destination": "/el/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/ksenagiseis",
+      "destination": "/el/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/ksenagiseis/",
+      "destination": "/el/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/arthra",
+      "destination": "/el/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/arthra/",
+      "destination": "/el/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/nea",
+      "destination": "/el/news/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/nea/",
+      "destination": "/el/news/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/nea-ekdiloseis",
+      "destination": "/el/news/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/nea-ekdiloseis/",
+      "destination": "/el/news/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/ekdiloseis",
+      "destination": "/el/news/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/ekdiloseis/",
+      "destination": "/el/news/",
+      "permanent": true
+    },
+    {
+      "source": "/a-walk-through-the-industrial-and-cosmopolitan-alleys-of-halepa",
+      "destination": "/paths-of-memory/industrial-and-cosmopolitan-alleys-of-halepa/",
+      "permanent": true
+    },
+    {
+      "source": "/a-walk-through-the-industrial-and-cosmopolitan-alleys-of-halepa/",
+      "destination": "/paths-of-memory/industrial-and-cosmopolitan-alleys-of-halepa/",
+      "permanent": true
+    },
+    {
+      "source": "/el/a-walk-through-the-industrial-and-cosmopolitan-alleys-of-halepa-ellinika",
+      "destination": "/el/paths-of-memory/industrial-and-cosmopolitan-alleys-of-halepa/",
+      "permanent": true
+    },
+    {
+      "source": "/el/a-walk-through-the-industrial-and-cosmopolitan-alleys-of-halepa-ellinika/",
+      "destination": "/el/paths-of-memory/industrial-and-cosmopolitan-alleys-of-halepa/",
+      "permanent": true
+    },
+    {
+      "source": "/memory-walks-in-the-martyred-village-of-kallikratis",
+      "destination": "/projects/memory-walks-in-the-martyred-village-of-kallikratis/",
+      "permanent": true
+    },
+    {
+      "source": "/memory-walks-in-the-martyred-village-of-kallikratis/",
+      "destination": "/projects/memory-walks-in-the-martyred-village-of-kallikratis/",
+      "permanent": true
+    },
+    {
+      "source": "/el/memory-walks-in-the-martyred-village-of-kallikratis-ellinika",
+      "destination": "/el/projects/memory-walks-in-the-martyred-village-of-kallikratis/",
+      "permanent": true
+    },
+    {
+      "source": "/el/memory-walks-in-the-martyred-village-of-kallikratis-ellinika/",
+      "destination": "/el/projects/memory-walks-in-the-martyred-village-of-kallikratis/",
+      "permanent": true
+    },
+    {
+      "source": "/historical-routes-in-sougia-moni-livadas-and-koustogerako",
+      "destination": "/projects/historical-routes-in-sougia-moni-livadas-and-koustogerako/",
+      "permanent": true
+    },
+    {
+      "source": "/historical-routes-in-sougia-moni-livadas-and-koustogerako/",
+      "destination": "/projects/historical-routes-in-sougia-moni-livadas-and-koustogerako/",
+      "permanent": true
+    },
+    {
+      "source": "/el/historical-routes-in-sougia-moni-livadas-and-koustogerako-ellinika",
+      "destination": "/el/projects/historical-routes-in-sougia-moni-livadas-and-koustogerako/",
+      "permanent": true
+    },
+    {
+      "source": "/el/historical-routes-in-sougia-moni-livadas-and-koustogerako-ellinika/",
+      "destination": "/el/projects/historical-routes-in-sougia-moni-livadas-and-koustogerako/",
+      "permanent": true
+    },
+    {
+      "source": "/a-historical-walk-through-halepa",
+      "destination": "/news/a-historical-walk-through-halepa/",
+      "permanent": true
+    },
+    {
+      "source": "/a-historical-walk-through-halepa/",
+      "destination": "/news/a-historical-walk-through-halepa/",
+      "permanent": true
+    },
+    {
+      "source": "/el/a-historical-walk-through-halepa-ellinika",
+      "destination": "/el/news/a-historical-walk-through-halepa/",
+      "permanent": true
+    },
+    {
+      "source": "/el/a-historical-walk-through-halepa-ellinika/",
+      "destination": "/el/news/a-historical-walk-through-halepa/",
+      "permanent": true
+    },
+    {
+      "source": "/building-the-sfakia-library",
+      "destination": "/projects/building-the-sfakia-library/",
+      "permanent": true
+    },
+    {
+      "source": "/building-the-sfakia-library/",
+      "destination": "/projects/building-the-sfakia-library/",
+      "permanent": true
+    },
+    {
+      "source": "/el/building-the-sfakia-library-ellinika",
+      "destination": "/el/projects/building-the-sfakia-library/",
+      "permanent": true
+    },
+    {
+      "source": "/el/building-the-sfakia-library-ellinika/",
+      "destination": "/el/projects/building-the-sfakia-library/",
+      "permanent": true
+    },
+    {
+      "source": "/halepa-cosmopolitan-life-and-industry",
+      "destination": "/paths-of-memory/halepa-guided-tour/",
+      "permanent": true
+    },
+    {
+      "source": "/halepa-cosmopolitan-life-and-industry/",
+      "destination": "/paths-of-memory/halepa-guided-tour/",
+      "permanent": true
+    },
+    {
+      "source": "/el/halepa-cosmopolitan-life-and-industry-ellinika",
+      "destination": "/el/paths-of-memory/halepa-guided-tour/",
+      "permanent": true
+    },
+    {
+      "source": "/el/halepa-cosmopolitan-life-and-industry-ellinika/",
+      "destination": "/el/paths-of-memory/halepa-guided-tour/",
+      "permanent": true
+    },
+    {
+      "source": "/cultural-memory-at-hacksocial-crete-2025-second-prize-for-our-first-initiative-2",
+      "destination": "/news/hacksocial-crete-2025-second-prize/",
+      "permanent": true
+    },
+    {
+      "source": "/cultural-memory-at-hacksocial-crete-2025-second-prize-for-our-first-initiative-2/",
+      "destination": "/news/hacksocial-crete-2025-second-prize/",
+      "permanent": true
+    },
+    {
+      "source": "/el/cultural-memory-at-hacksocial-crete-2025-second-prize-for-our-first-initiative-2-ellinika",
+      "destination": "/el/news/hacksocial-crete-2025-second-prize/",
+      "permanent": true
+    },
+    {
+      "source": "/el/cultural-memory-at-hacksocial-crete-2025-second-prize-for-our-first-initiative-2-ellinika/",
+      "destination": "/el/news/hacksocial-crete-2025-second-prize/",
+      "permanent": true
+    },
+    {
+      "source": "/walking-through-the-history-of-halepa-with-the-students-of-the-10th-elementary-school-2",
+      "destination": "/news/halepa-walk-with-10th-elementary-school/",
+      "permanent": true
+    },
+    {
+      "source": "/walking-through-the-history-of-halepa-with-the-students-of-the-10th-elementary-school-2/",
+      "destination": "/news/halepa-walk-with-10th-elementary-school/",
+      "permanent": true
+    },
+    {
+      "source": "/el/walking-through-the-history-of-halepa-with-the-students-of-the-10th-elementary-school-2-ellinika",
+      "destination": "/el/news/halepa-walk-with-10th-elementary-school/",
+      "permanent": true
+    },
+    {
+      "source": "/el/walking-through-the-history-of-halepa-with-the-students-of-the-10th-elementary-school-2-ellinika/",
+      "destination": "/el/news/halepa-walk-with-10th-elementary-school/",
+      "permanent": true
+    },
+    {
+      "source": "/dt_team/emmanouil-xylakis",
+      "destination": "/about/#emmanouil-xylakis",
+      "permanent": true
+    },
+    {
+      "source": "/dt_team/emmanouil-xylakis/",
+      "destination": "/about/#emmanouil-xylakis",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/emmanouil-xylakis-ellinika",
+      "destination": "/el/about/#emmanouil-xylakis",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/emmanouil-xylakis-ellinika/",
+      "destination": "/el/about/#emmanouil-xylakis",
+      "permanent": true
+    },
+    {
+      "source": "/dt_team/stelios-mavrakis",
+      "destination": "/about/#stelios-mavrakis",
+      "permanent": true
+    },
+    {
+      "source": "/dt_team/stelios-mavrakis/",
+      "destination": "/about/#stelios-mavrakis",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/stelios-mavrakis-ellinika",
+      "destination": "/el/about/#stelios-mavrakis",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/stelios-mavrakis-ellinika/",
+      "destination": "/el/about/#stelios-mavrakis",
+      "permanent": true
+    },
+    {
+      "source": "/dt_team/giorgos-psaroudakis",
+      "destination": "/about/#giorgos-psaroudakis",
+      "permanent": true
+    },
+    {
+      "source": "/dt_team/giorgos-psaroudakis/",
+      "destination": "/about/#giorgos-psaroudakis",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/giorgos-psaroudakis-ellinika",
+      "destination": "/el/about/#giorgos-psaroudakis",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/giorgos-psaroudakis-ellinika/",
+      "destination": "/el/about/#giorgos-psaroudakis",
+      "permanent": true
+    },
+    {
+      "source": "/dt_team/anja-zuckmantel",
+      "destination": "/about/#anja-zuckmantel",
+      "permanent": true
+    },
+    {
+      "source": "/dt_team/anja-zuckmantel/",
+      "destination": "/about/#anja-zuckmantel",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/anja-zuckmantel-ellinika",
+      "destination": "/el/about/#anja-zuckmantel",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/anja-zuckmantel-ellinika/",
+      "destination": "/el/about/#anja-zuckmantel",
+      "permanent": true
+    },
+    {
+      "source": "/dt_team/giannis-aristarchos-poulakas",
+      "destination": "/about/#giannis-aristarchos-poulakas",
+      "permanent": true
+    },
+    {
+      "source": "/dt_team/giannis-aristarchos-poulakas/",
+      "destination": "/about/#giannis-aristarchos-poulakas",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/giannis-aristarchos-poulakas-ellinika",
+      "destination": "/el/about/#giannis-aristarchos-poulakas",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/giannis-aristarchos-poulakas-ellinika/",
+      "destination": "/el/about/#giannis-aristarchos-poulakas",
+      "permanent": true
+    },
+    {
+      "source": "/dt_team/panagiotis-papadakis",
+      "destination": "/about/#panagiotis-papadakis",
+      "permanent": true
+    },
+    {
+      "source": "/dt_team/panagiotis-papadakis/",
+      "destination": "/about/#panagiotis-papadakis",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/panagiotis-papadakis-ellinika",
+      "destination": "/el/about/#panagiotis-papadakis",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/panagiotis-papadakis-ellinika/",
+      "destination": "/el/about/#panagiotis-papadakis",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    }
+  ]
+}

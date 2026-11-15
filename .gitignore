@@ -1,0 +1,16 @@
+# Raw WordPress crawl (API dumps + original downloads, ~75 MB) — kept locally only
+_crawl/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Vercel CLI
+.vercel/
