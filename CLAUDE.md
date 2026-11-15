@@ -51,12 +51,18 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
 - [x] Link checker passes (0 broken references); checked in browser at desktop and mobile widths
 - [x] Paths of Memory post for the Halepa web app (`halepa-paths-of-memory-app`, EN + EL), adapted from the
       presentation slide: feature grid with icons, device mockups, how-to steps, QR-code panel (`{{app_cta}}`)
-- [ ] Not yet in a git repo / GitHub / Vercel
+- [x] GitHub repo: https://github.com/xylakis/Cultural_Memory_website (branch `main`) — `_crawl/` is gitignored
+- [x] Deployed on Vercel (team "xylakis' projects", Hobby), auto-deploys on every push to `main`.
+      Live preview: **https://culturalmemorywebsite.vercel.app/** — verified 2026-11-15: EN/EL pages, new posts,
+      sitemap, custom 404, old-URL redirects (308) and cache/security headers all working.
 
 ## Todo
 
 **Needed before going live**
-- [ ] Create GitHub repo, push, import into Vercel, add domain `culturalmemory.gr` (+ `www`) and switch DNS.
+- [ ] Add domain `culturalmemory.gr` (+ `www`) in Vercel → Settings → Domains and switch DNS at the registrar
+      (only when ready to retire WordPress). Until then, canonical tags and `sitemap.xml` already point to
+      `https://culturalmemory.gr/...` (`baseUrl` in `site.json`), so the vercel.app copy won't compete in search.
+- [ ] After the domain switch: submit `https://culturalmemory.gr/sitemap.xml` in Google Search Console.
 - [ ] Contact form: create a Formspree form (or similar) and paste the endpoint into
       `content/site.json → contactFormEndpoint` (currently falls back to opening the visitor's email app).
 - [ ] Online donations: the old GiveWP form is gone. Set up a Stripe Payment Link / PayPal / Donorbox and paste
@@ -99,6 +105,11 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
   New: `kind: "app"` label, optional `hero` field in `posts.json` (post header image separate from the card
   image), `{{app_cta}}` placeholder, `memoryAppUrl` / `memoryAppQr` settings, CSS for `.cm-features`,
   `.cm-steps`, `.cm-app`, `.cm-figure--plain`.
+- **2026-11-15** — Pushed to GitHub (`xylakis/Cultural_Memory_website`, "Initial commit") and imported into
+  Vercel (project names must be lowercase, e.g. `cultural-memory-website`). Workflow from now on:
+  edit → `python tools/build.py` → `python tools/check_links.py` → commit + push → Vercel redeploys.
+- **2026-11-15** — Gallery page: added 4 Kallikratis photos (group on the road, guide, memorial, church), spread
+  through the list in `content/site.json → gallery` (23 photos total). Gallery order = order in that list.
 - Note: `.claude/launch.json` hard-codes port 8080 in the command (now with `autoPort: false`); if 8080 is
   busy, stop the old `python -m http.server` process first.
 - **2026-11-15** — Added News post "Historical Walk through the Martyred Village of Kallikratis"
