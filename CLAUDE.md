@@ -51,6 +51,7 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
 - [x] SEO: titles, descriptions, canonical, hreflang EN/EL, Open Graph, sitemap.xml, robots.txt
 - [x] `vercel.json` with 62 redirects from old WordPress URLs + caching/security headers
 - [x] Link checker passes (0 broken references); checked in browser at desktop and mobile widths
+- [x] Headquarters moved to Imbros, Sfakia: EN/EL contact details, footer, contact-page descriptions and exact map pin updated (35.254742, 24.172026).
 - [x] Paths of Memory post for the Halepa web app (`halepa-paths-of-memory-app`, EN + EL), adapted from the
       presentation slide: feature grid with icons, device mockups, how-to steps, QR-code panel (`{{app_cta}}`)
 - [x] GitHub repo: https://github.com/xylakis/Cultural_Memory_website (branch `main`) — `_crawl/` is gitignored
@@ -71,7 +72,7 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
       it into `content/site.json → donateUrl` (bank transfer details are shown meanwhile).
 - [ ] Proof-read Greek copy that was newly written for the redesign (hero lede, section intros, headings such as
       "Η ιστορία, πέρα από το αρχείο", card/footer labels in `site.json`).
-- [ ] Check the contact map pin location for Askyfou (`MAP` in `tools/build.py`).
+- [x] Contact map pin verified against the supplied Google Maps link for the new Imbros headquarters (`map_embed` in `tools/build.py`).
 - [x] Halepa web app URL set in `content/site.json → memoryAppUrl` (https://vite-project-lemon-delta.vercel.app/)
       — "Open the app" button + clickable QR. If the app moves to its own domain, update it there and rebuild.
 - [ ] Confirm the QR image (cropped from the slide) points to the same URL as `memoryAppUrl` — it could not be
@@ -122,3 +123,6 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
   Greek content (declined by case), plus header/footer brand, page titles, og:site_name via `siteName`. Legal
   name corrected from «Πολιτιστική» to «Πολιτισμική». Nav links no longer wrap (`white-space: nowrap`) and the
   mobile menu now starts at ≤1200px (was 1080px) so the longer Greek labels fit.
+- **2026-12-30** — Changed the headquarters from Askyfou to Imbros, Sfakia, using the supplied Google Maps
+  point (35.254742, 24.172026). Updated EN/EL addresses (contact details and every footer), contact-page
+  descriptions and the OpenStreetMap embed, with language-specific map labels and a closer view.

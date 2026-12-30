@@ -395,9 +395,12 @@ def contact_form(lang):
 </form>"""
 
 
-MAP = """<section class="map" aria-label="Map">
-  <iframe title="Askyfou, Sfakia — OpenStreetMap" loading="lazy"
-    src="https://www.openstreetmap.org/export/embed.html?bbox=24.130%2C35.270%2C24.240%2C35.320&amp;layer=mapnik&amp;marker=35.2945%2C24.1855"></iframe>
+def map_embed(lang):
+    label = "Χάρτης" if lang == "el" else "Map"
+    title = "Ίμπρος, Σφακιά — OpenStreetMap" if lang == "el" else "Imbros, Sfakia — OpenStreetMap"
+    return f"""<section class="map" aria-label="{label}">
+  <iframe title="{title}" loading="lazy"
+    src="https://www.openstreetmap.org/export/embed.html?bbox=24.164026%2C35.250742%2C24.180026%2C35.258742&amp;layer=mapnik&amp;marker=35.254742%2C24.172026"></iframe>
 </section>"""
 
 
@@ -419,7 +422,7 @@ def render_placeholders(lang, body):
         fn = {"team": lambda: team(lang), "gallery": lambda: gallery(SITE["gallery"]), "bank": lambda: bank(lang),
               "donate_online": lambda: donate_online(lang), "contact_form": lambda: contact_form(lang),
               "contact_details": lambda: contact_details(lang), "support_band": lambda: support_band(lang),
-              "support_cta": lambda: support_cta(lang), "map": lambda: MAP, "app_cta": lambda: app_cta(lang)}.get(key)
+              "support_cta": lambda: support_cta(lang), "map": lambda: map_embed(lang), "app_cta": lambda: app_cta(lang)}.get(key)
         if fn:
             return fn()
         print("  ! unknown placeholder", m.group(0))
