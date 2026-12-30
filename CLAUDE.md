@@ -7,8 +7,8 @@ Test for whatever
 
 ## What this is
 
-Static bilingual (EN at `/`, EL at `/el/`) website for Cultural Memory (Πολιτιστική Μνήμη ΚοινΣΕπ),
-a social cooperative in Chania, Crete. Replaces the WordPress site at https://culturalmemory.gr.
+Static bilingual (EN at `/`, EL at `/el/`) website for Cultural Memory (Πολιτισμική Μνήμη ΚοινΣΕπ),
+a social cooperative in Chania, Crete. **Live at https://culturalmemory.gr** (replaced the old WordPress site there).
 Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed and served as-is.
 
 ## Architecture (read README.md for full details)
@@ -58,16 +58,34 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
       presentation slide: feature grid with icons, device mockups, how-to steps, QR-code panel (`{{app_cta}}`)
 - [x] GitHub repo: https://github.com/xylakis/Cultural_Memory_website (branch `main`) — `_crawl/` is gitignored
 - [x] Deployed on Vercel (team "xylakis' projects", Hobby), auto-deploys on every push to `main`.
-      Live preview: **https://culturalmemorywebsite.vercel.app/** — verified 2026-11-15: EN/EL pages, new posts,
+      Vercel address: https://culturalmemorywebsite.vercel.app/ — verified 2026-11-15: EN/EL pages, new posts,
       sitemap, custom 404, old-URL redirects (308) and cache/security headers all working.
+- [x] **Live on https://culturalmemory.gr since 2026-12-30**, with HTTPS (certificate managed by Vercel).
+      `www` and `http://` redirect (308) to it. See "Domain & hosting" below.
+
+## Domain & hosting
+
+- Domain and DNS are managed at **Hostinger** (hPanel → Domains → DNS / Nameservers). Nameservers stay at
+  Hostinger (`ns1`/`ns2.dns-parking.com`). Records used by the site:
+  - `A` `@` → `216.198.79.1` (Vercel)
+  - `CNAME` `www` → `cd3507e4d940af3f.vercel-dns-017.com` (Vercel)
+  - **No `AAAA` record on `@`.** The old one pointed to WordPress and conflicted with Vercel; don't re-add it.
+  - `A` `ftp` → `82.198.228.96` (old WordPress server; not used by the site)
+- Vercel: `culturalmemory.gr` = Production, `www.culturalmemory.gr` = 308 redirect to it.
+- The GitHub repo is **public**, because Vercel's free plan only deploys commits by the account owner when the
+  repo is private. Public means anyone can read it, but only invited collaborators can push. Never put
+  passwords, API keys or private data in it.
+- Keep the Hostinger domain registration and DNS active even if the WordPress hosting is cancelled.
 
 ## Todo
 
-**Needed before going live**
-- [ ] Add domain `culturalmemory.gr` (+ `www`) in Vercel → Settings → Domains and switch DNS at the registrar
-      (only when ready to retire WordPress). Until then, canonical tags and `sitemap.xml` already point to
-      `https://culturalmemory.gr/...` (`baseUrl` in `site.json`), so the vercel.app copy won't compete in search.
-- [ ] After the domain switch: submit `https://culturalmemory.gr/sitemap.xml` in Google Search Console.
+**Next steps now that the site is live**
+- [x] Domain `culturalmemory.gr` (+ `www`) connected to Vercel and DNS switched at Hostinger (2026-12-30).
+- [ ] Check that Hostinger's nameservers have stopped returning the deleted `AAAA` record:
+      `nslookup -type=AAAA culturalmemory.gr ns1.dns-parking.com` (and `ns2`). On 2026-12-30 they still returned
+      it at times, which can send some visitors to the old WordPress site. If it persists, ask Hostinger support.
+- [ ] Back up the old WordPress site, then cancel only its hosting once the new site has run well for a few weeks.
+- [ ] Submit `https://culturalmemory.gr/sitemap.xml` in Google Search Console.
 - [ ] Contact form: create a Formspree form (or similar) and paste the endpoint into
       `content/site.json → contactFormEndpoint` (currently falls back to opening the visitor's email app).
 - [ ] Online donations: the old GiveWP form is gone. Set up a Stripe Payment Link / PayPal / Donorbox and paste
@@ -128,3 +146,6 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
 - **2026-12-30** — Changed the headquarters from Askyfou to Imbros, Sfakia, using the supplied Google Maps
   point (35.254742, 24.172026). Updated EN/EL addresses (contact details and every footer), contact-page
   descriptions and the OpenStreetMap embed, with language-specific map labels and a closer view.
+- **2026-12-30** — Site went live on https://culturalmemory.gr: domain added in Vercel, DNS records changed at
+  Hostinger, GitHub repo made public so collaborators' commits can deploy on Vercel's free plan. Checked: EN/EL home
+  pages, sitemap, HTTPS, and the `www` and `http://` redirects.
