@@ -23,6 +23,8 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
 
 ## Conventions
 
+- **Git:** never commit or push, and don't ask or offer to. The user and their collaborators always do this
+  themselves. After a change, just build, run the link check and report what changed.
 - Every page/text must exist in **both English and Greek**. UI strings live in `content/site.json → i18n`.
 - **Name:** "Cultural Memory" in English, **«Πολιτισμική Μνήμη»** everywhere on the Greek site (templates read
   `i18n.<lang>.siteName`). Decline it in Greek text: η/την Πολιτισμική Μνήμη, της Πολιτισμικής Μνήμης; after
@@ -107,7 +109,7 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
   `.cm-steps`, `.cm-app`, `.cm-figure--plain`.
 - **2026-11-15** — Pushed to GitHub (`xylakis/Cultural_Memory_website`, "Initial commit") and imported into
   Vercel (project names must be lowercase, e.g. `cultural-memory-website`). Workflow from now on:
-  edit → `python tools/build.py` → `python tools/check_links.py` → commit + push → Vercel redeploys.
+  edit → `python tools/build.py` → `python tools/check_links.py` → commit + push (done by the team, not Claude) → Vercel redeploys.
 - **2026-11-15** — Gallery page: added 4 Kallikratis photos (group on the road, guide, memorial, church), spread
   through the list in `content/site.json → gallery` (23 photos total). Gallery order = order in that list.
 - Note: `.claude/launch.json` hard-codes port 8080 in the command (now with `autoPort: false`); if 8080 is
