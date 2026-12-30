@@ -3,6 +3,8 @@
 Project notes for Claude (and humans). Keep the **Status**, **Todo** and **Log** sections up to date
 whenever work is done on this project.
 
+Test for whatever
+
 ## What this is
 
 Static bilingual (EN at `/`, EL at `/el/`) website for Cultural Memory (Πολιτιστική Μνήμη ΚοινΣΕπ),
