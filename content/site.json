@@ -56,8 +56,8 @@
     },
     "paths-of-memory": {
       "hero": "media/vyrsodepses.jpg",
-      "en": {"title": "Paths of Memory", "eyebrow": "", "intro": "Walk with us through neighbourhoods and villages whose streets still carry their history — in person, or through our articles."},
-      "el": {"title": "Μονοπάτια Μνήμης", "eyebrow": "", "intro": "Περπατήστε μαζί μας σε γειτονιές και χωριά που οι δρόμοι τους κουβαλούν ακόμη την ιστορία τους — από κοντά ή μέσα από τα άρθρα μας."}
+      "en": {"title": "Paths of Memory", "eyebrow": "", "intro": "Walk through neighbourhoods and villages whose streets still carry their history — in person, or through our articles."},
+      "el": {"title": "Μονοπάτια Μνήμης", "eyebrow": "", "intro": "Περπατήστε σε γειτονιές και χωριά που οι δρόμοι τους κουβαλούν ακόμη την ιστορία τους — από κοντά ή μέσα από τα άρθρα μας."}
     },
     "news": {
       "hero": "media/681541878_122172068600920445_3187647022591491464_n.jpg",

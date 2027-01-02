@@ -56,6 +56,8 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
 - [x] Headquarters moved to Imbros, Sfakia: EN/EL contact details, footer, contact-page descriptions and exact map pin updated (35.254742, 24.172026).
 - [x] Paths of Memory post for the Halepa web app (`halepa-paths-of-memory-app`, EN + EL), adapted from the
       presentation slide: feature grid with icons, device mockups, how-to steps, QR-code panel (`{{app_cta}}`)
+- [x] Homepage features the Halepa self-guided web app (EN + EL); the guided-tour post is unlisted from section
+      and related-post cards, and the app article no longer promotes the tour.
 - [x] GitHub repo: https://github.com/xylakis/Cultural_Memory_website (branch `main`) — `_crawl/` is gitignored
 - [x] Deployed on Vercel (team "xylakis' projects", Hobby), auto-deploys on every push to `main`.
       Vercel address: https://culturalmemorywebsite.vercel.app/ — verified 2026-11-15: EN/EL pages, new posts,
@@ -155,3 +157,7 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
   information" now fills the row on project pages (`.cm-info`). Also moved the team's removal of the small green
   sentences above page titles from `public/` into the source (empty eyebrow in `{{page_hero:…}}` / `site.json` = hidden;
   commented out in `home.html`). The Support page keeps its one.
+- **2027-01-02** — Paths of Memory: removed "with us" / «μαζί μας» from the intro and hid `halepa-guided-tour`
+  from all cards with `"listed": false` in `posts.json` (its existing URL remains available). The homepage now
+  features "Chania – Halepa: Paths of Memory Web App" and its self-guided subtitle, linking to the app article.
+  Removed the guided-tour invitation from that article. Updated both EN and EL.

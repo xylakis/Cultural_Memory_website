@@ -247,7 +247,8 @@ def card(lang, p, heading="h3"):
 
 
 def cards(lang, section, limit=None, exclude=None):
-    items = [p for p in POSTS if p["section"] == section and p["slug"] != exclude]
+    items = [p for p in POSTS if p["section"] == section and p["slug"] != exclude
+             and p.get("listed", True)]
     items.sort(key=lambda p: p["date"], reverse=True)
     if limit:
         items = items[:limit]

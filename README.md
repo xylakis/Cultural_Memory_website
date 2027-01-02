@@ -77,6 +77,8 @@ First time on a computer: install Python 3.11 or newer (tick "Add python.exe to 
    `<div class="cm-gallery"><a href="media/a.jpg"><img src="media/a.jpg" alt=""></a>…</div>`.
 4. Run the build.
 
+Set `"listed": false` on a post in `content/posts.json` to hide it from section and related-post cards while keeping its existing page URL available.
+
 ### Placeholders available in page files
 
 `{{url:/about/}}` language-aware link · `{{img:media/x.jpg|class|sizes|eager}}` responsive image ·
