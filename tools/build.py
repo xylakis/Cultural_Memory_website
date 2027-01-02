@@ -260,33 +260,12 @@ def page_hero(title, eyebrow, lede, image=""):
     return f"""<section class="{cls}">
   {media}
   <div class="container page-hero__inner">
-    <p class="eyebrow">{esc(eyebrow)}</p>
+    {f'<p class="eyebrow">{esc(eyebrow)}</p>' if eyebrow else ''}
     <h1>{esc(title)}</h1>
     {f'<p class="lede">{esc(lede)}</p>' if lede else ''}
   </div>
   <span class="page-hero__leaf" aria-hidden="true">{LEAF}</span>
 </section>"""
-
-
-def support_band(lang):
-    t = T(lang)
-    return f"""<section class="support-band">
-  <span class="support-band__leaf" aria-hidden="true">{LEAF}</span>
-  <div class="container support-band__inner reveal">
-    <h2>{esc(t['supportCtaTitle'])}</h2>
-    <p>{esc(t['supportCtaText'])}</p>
-    <a class="btn btn--light" href="{url(lang, '/support/')}">{esc(t['supportCtaButton'])}</a>
-  </div>
-</section>"""
-
-
-def support_cta(lang):
-    t = T(lang)
-    return f"""<aside class="cm-support">
-  <h3>{esc(t['supportCtaTitle'])}</h3>
-  <p>{esc(t['supportCtaText'])}</p>
-  <a class="btn" href="{url(lang, '/support/')}">{esc(t['supportCtaButton'])}</a>
-</aside>"""
 
 
 def app_cta(lang):
@@ -421,8 +400,8 @@ def render_placeholders(lang, body):
             return SITE["tourBookingUrl"]
         fn = {"team": lambda: team(lang), "gallery": lambda: gallery(SITE["gallery"]), "bank": lambda: bank(lang),
               "donate_online": lambda: donate_online(lang), "contact_form": lambda: contact_form(lang),
-              "contact_details": lambda: contact_details(lang), "support_band": lambda: support_band(lang),
-              "support_cta": lambda: support_cta(lang), "map": lambda: map_embed(lang), "app_cta": lambda: app_cta(lang)}.get(key)
+              "contact_details": lambda: contact_details(lang),
+              "map": lambda: map_embed(lang), "app_cta": lambda: app_cta(lang)}.get(key)
         if fn:
             return fn()
         print("  ! unknown placeholder", m.group(0))
@@ -464,7 +443,6 @@ def build_sections(lang):
         st = s[lang]
         body = page_hero(st["title"], st["eyebrow"], st["intro"], s.get("hero", ""))
         body += f'<section class="section"><div class="container">{cards(lang, section)}</div></section>'
-        body += support_band(lang)
         path = f"/{section}/"
         write(url(lang, path), layout(lang, path, st["title"], st["intro"], body, active=section, image=s.get("hero")))
 
@@ -503,8 +481,7 @@ def build_posts(lang):
     {more}
   </div>
 </section>"""
-        cta = "" if "cm-support" in content else f'<div class="container prose-wrap">{support_cta(lang)}</div>'
-        body = hero + f'<article class="post"><div class="container prose-wrap"><div class="prose">{content}</div></div>{cta}</article>' + related
+        body = hero + f'<article class="post"><div class="container prose-wrap"><div class="prose">{content}</div></div></article>' + related
         path = f"/{p['section']}/{p['slug']}/"
         write(url(lang, path), layout(lang, path, title, p["excerpt"].get(lang) or p["excerpt"]["en"], body,
                                       active=p["section"], body_class="page-post", image=p["image"]))

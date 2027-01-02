@@ -150,3 +150,8 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
 - **2026-12-30** — Fixed old WordPress addresses that returned 404, first noticed from Google: `/el/home-ελληνικά/` failed because
   the redirect used lowercase percent-encoding. Added `PATTERN_REDIRECTS` in `tools/build.py` plus redirects for nested
   categories, `/dt_team/` and `/product-category/self-guided-apps/` (72 redirects in total).
+- **2027-01-02** — Removed the "Help keep local memory alive" support section above the footer on all pages and posts
+  (EN + EL), with its template code, strings and CSS; the menu button, footer link and Support page stay. "Project
+  information" now fills the row on project pages (`.cm-info`). Also moved the team's removal of the small green
+  sentences above page titles from `public/` into the source (empty eyebrow in `{{page_hero:…}}` / `site.json` = hidden;
+  commented out in `home.html`). The Support page keeps its one.

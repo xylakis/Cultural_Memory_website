@@ -51,18 +51,18 @@
   "sections": {
     "projects": {
       "hero": "media/1773049614722.jpg",
-      "en": {"title": "Our Projects", "eyebrow": "Ongoing work", "intro": "Research, routes and community initiatives that bring the memory of Cretan places back into public life."},
-      "el": {"title": "Τα έργα μας", "eyebrow": "Έργα σε εξέλιξη", "intro": "Έρευνα, διαδρομές και πρωτοβουλίες των κοινοτήτων που επαναφέρουν τη μνήμη των τόπων της Κρήτης στη δημόσια ζωή."}
+      "en": {"title": "Our Projects", "eyebrow": "", "intro": "Research, routes and community initiatives that bring the memory of Cretan places back into public life."},
+      "el": {"title": "Τα έργα μας", "eyebrow": "", "intro": "Έρευνα, διαδρομές και πρωτοβουλίες των κοινοτήτων που επαναφέρουν τη μνήμη των τόπων της Κρήτης στη δημόσια ζωή."}
     },
     "paths-of-memory": {
       "hero": "media/vyrsodepses.jpg",
-      "en": {"title": "Paths of Memory", "eyebrow": "Guided tours & articles", "intro": "Walk with us through neighbourhoods and villages whose streets still carry their history — in person, or through our articles."},
-      "el": {"title": "Μονοπάτια Μνήμης", "eyebrow": "Ξεναγήσεις & άρθρα", "intro": "Περπατήστε μαζί μας σε γειτονιές και χωριά που οι δρόμοι τους κουβαλούν ακόμη την ιστορία τους — από κοντά ή μέσα από τα άρθρα μας."}
+      "en": {"title": "Paths of Memory", "eyebrow": "", "intro": "Walk with us through neighbourhoods and villages whose streets still carry their history — in person, or through our articles."},
+      "el": {"title": "Μονοπάτια Μνήμης", "eyebrow": "", "intro": "Περπατήστε μαζί μας σε γειτονιές και χωριά που οι δρόμοι τους κουβαλούν ακόμη την ιστορία τους — από κοντά ή μέσα από τα άρθρα μας."}
     },
     "news": {
       "hero": "media/681541878_122172068600920445_3187647022591491464_n.jpg",
-      "en": {"title": "News & Events", "eyebrow": "From the cooperative", "intro": "Walks, workshops, awards and moments from our work across Crete."},
-      "el": {"title": "Νέα και εκδηλώσεις", "eyebrow": "Από τον συνεταιρισμό", "intro": "Περίπατοι, εργαστήρια, διακρίσεις και στιγμές από τη δουλειά μας σε όλη την Κρήτη."}
+      "en": {"title": "News & Events", "eyebrow": "", "intro": "Walks, workshops, awards and moments from our work across Crete."},
+      "el": {"title": "Νέα και εκδηλώσεις", "eyebrow": "", "intro": "Περίπατοι, εργαστήρια, διακρίσεις και στιγμές από τη δουλειά μας σε όλη την Κρήτη."}
     }
   },
 
@@ -79,9 +79,6 @@
       "status": "Ongoing",
       "moreFrom": "More from",
       "backTo": "Back to",
-      "supportCtaTitle": "Help keep local memory alive",
-      "supportCtaText": "Your donation supports research, oral history recording and community-based heritage projects like this one.",
-      "supportCtaButton": "Support this work",
       "bookTour": "Book the Halepa tour",
       "appCtaTitle": "Walk Halepa with the app", "appCtaText": "Scan the code with your phone’s camera to open the Paths of Memory app. It’s free and runs in your browser.", "appOpen": "Open the app", "appQrAlt": "QR code that opens the Halepa Paths of Memory web app",
       "footerAbout": "A social cooperative connecting people, places and history through public history, local heritage and memory-based cultural initiatives.",
@@ -108,9 +105,6 @@
       "status": "Σε εξέλιξη",
       "moreFrom": "Περισσότερα από",
       "backTo": "Επιστροφή σε",
-      "supportCtaTitle": "Βοηθήστε να μείνει ζωντανή η τοπική μνήμη",
-      "supportCtaText": "Η δωρεά σας στηρίζει την έρευνα, την καταγραφή προφορικών μαρτυριών και έργα πολιτιστικής κληρονομιάς των κοινοτήτων, όπως αυτό.",
-      "supportCtaButton": "Στηρίξτε το έργο",
       "bookTour": "Κράτηση για τη Χαλέπα",
       "appCtaTitle": "Περπατήστε τη Χαλέπα με την εφαρμογή", "appCtaText": "Σαρώστε τον κωδικό με την κάμερα του κινητού σας για να ανοίξετε την εφαρμογή «Μονοπάτια Μνήμης». Είναι δωρεάν και λειτουργεί στον browser σας.", "appOpen": "Άνοιγμα εφαρμογής", "appQrAlt": "Κωδικός QR που ανοίγει την εφαρμογή «Μονοπάτια Μνήμης» της Χαλέπας",
       "footerAbout": "Κοινωνικός συνεταιρισμός που συνδέει ανθρώπους, τόπους και ιστορία μέσα από τη δημόσια ιστορία, την τοπική κληρονομιά και πολιτιστικές πρωτοβουλίες με επίκεντρο τη μνήμη.",

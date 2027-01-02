@@ -47,6 +47,18 @@ First time on a computer: install Python 3.11 or newer (tick "Add python.exe to 
 
 ## Editing the site
 
+> **Important: make manual changes in `content/`, not in the `public/` pages.**
+> The pages in `public/` are generated. `python tools/build.py` copies your changes from `content/` into `public/`,
+> so both stay in sync, and it **overwrites anything edited by hand** in the `public/` pages.
+> After every change, run the build and commit **both** `content/` and `public/`.
+
+| To change… | Edit | Then |
+|---|---|---|
+| Text, posts, team, menu and footer labels | `content/` (both English and Greek) | run the build |
+| Photos | add to `media/`, then use them in `content/` | run the build |
+| Page structure (header, footer, templates) | `tools/build.py` | run the build |
+| Design and behaviour | `public/assets/css/styles.css`, `public/assets/js/main.js` (the exceptions: edit directly) | run the build |
+
 1. Edit files in `content/` (or add images to `media/`).
 2. Preview your changes locally (see above).
 3. Check that no links or images are broken (must report 0):
@@ -70,7 +82,7 @@ First time on a computer: install Python 3.11 or newer (tick "Add python.exe to 
 `{{url:/about/}}` language-aware link · `{{img:media/x.jpg|class|sizes|eager}}` responsive image ·
 `{{cards:projects:3}}` latest cards from a section · `{{page_hero:Title|Eyebrow|Lede|media/x.jpg}}` ·
 `{{team}}` `{{gallery}}` `{{bank}}` `{{donate_online}}` `{{contact_form}}` `{{contact_details}}` `{{map}}`
-`{{support_band}}` `{{support_cta}}` `{{tourBookingUrl}}`
+`{{tourBookingUrl}}`
 
 ## Hosting
 
