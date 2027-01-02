@@ -216,13 +216,33 @@
       "permanent": true
     },
     {
-      "source": "/el/home-%ce%b5%ce%bb%ce%bb%ce%b7%ce%bd%ce%b9%ce%ba%ce%ac",
-      "destination": "/el/",
+      "source": "/dt_team",
+      "destination": "/about/",
       "permanent": true
     },
     {
-      "source": "/el/home-%ce%b5%ce%bb%ce%bb%ce%b7%ce%bd%ce%b9%ce%ba%ce%ac/",
-      "destination": "/el/",
+      "source": "/dt_team/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team",
+      "destination": "/el/about/",
+      "permanent": true
+    },
+    {
+      "source": "/el/dt_team/",
+      "destination": "/el/about/",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/self-guided-apps",
+      "destination": "/paths-of-memory/halepa-paths-of-memory-app/",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/self-guided-apps/",
+      "destination": "/paths-of-memory/halepa-paths-of-memory-app/",
       "permanent": true
     },
     {
@@ -623,6 +643,46 @@
     {
       "source": "/el/dt_team/panagiotis-papadakis-ellinika/",
       "destination": "/el/about/#panagiotis-papadakis",
+      "permanent": true
+    },
+    {
+      "source": "/el/home-(.*)",
+      "destination": "/el/",
+      "permanent": true
+    },
+    {
+      "source": "/home-3/(.*)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/category/our-projects/(.*)",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/category/newsevents/(.*)",
+      "destination": "/news/",
+      "permanent": true
+    },
+    {
+      "source": "/category/paths-of-memory/(.*)",
+      "destination": "/paths-of-memory/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/ta-erga-mas/(.*)",
+      "destination": "/el/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/nea-ekdiloseis/(.*)",
+      "destination": "/el/news/",
+      "permanent": true
+    },
+    {
+      "source": "/el/category/monopatia-mnimis/(.*)",
+      "destination": "/el/paths-of-memory/",
       "permanent": true
     }
   ],

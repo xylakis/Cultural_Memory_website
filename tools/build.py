@@ -550,12 +550,25 @@ STATIC_REDIRECTS = [
     ("/category/events", "/news/"),
     ("/shop", "/"), ("/cart", "/"), ("/checkout", "/"), ("/my-account", "/"), ("/refund_returns", "/"),
     ("/donor-dashboard", "/support/"), ("/donation-history", "/support/"),
-    ("/el/home-%ce%b5%ce%bb%ce%bb%ce%b7%ce%bd%ce%b9%ce%ba%ce%ac", "/el/"), ("/el/sxetika-me-emas", "/el/about/"),
+    ("/dt_team", "/about/"), ("/el/dt_team", "/el/about/"),
+    ("/product-category/self-guided-apps", "/paths-of-memory/halepa-paths-of-memory-app/"),
+    ("/el/sxetika-me-emas", "/el/about/"),
     ("/el/epikoinonia", "/el/contact/"), ("/el/stirixte-to-ergo-mas", "/el/support/"), ("/el/nea-kai-ekdiloseis", "/el/news/"),
     ("/el/category/ta-erga-mas", "/el/projects/"), ("/el/category/erga-se-exelixi", "/el/projects/"),
     ("/el/category/monopatia-mnimis", "/el/paths-of-memory/"), ("/el/category/ksenagiseis", "/el/paths-of-memory/"),
     ("/el/category/arthra", "/el/paths-of-memory/"), ("/el/category/nea", "/el/news/"),
     ("/el/category/nea-ekdiloseis", "/el/news/"), ("/el/category/ekdiloseis", "/el/news/"),
+]
+
+# Patterns, applied after the exact redirects above. Vercel matches the raw, case-sensitive URL, so never write
+# percent-encoded Greek in a redirect (%ce%b5 does not match %CE%B5): use a pattern such as /el/home-(.*) instead.
+PATTERN_REDIRECTS = [
+    ("/el/home-(.*)", "/el/"),  # old Greek home page: /el/home-ελληνικά/
+    ("/home-3/(.*)", "/"),
+    ("/category/our-projects/(.*)", "/projects/"), ("/category/newsevents/(.*)", "/news/"),
+    ("/category/paths-of-memory/(.*)", "/paths-of-memory/"),
+    ("/el/category/ta-erga-mas/(.*)", "/el/projects/"), ("/el/category/nea-ekdiloseis/(.*)", "/el/news/"),
+    ("/el/category/monopatia-mnimis/(.*)", "/el/paths-of-memory/"),
 ]
 
 
@@ -577,6 +590,9 @@ def build_vercel_json():
     for m in TEAM:
         add(f"/dt_team/{m['slug']}", f"/about/#{m['slug']}")
         add(f"/el/dt_team/{m['slug']}-ellinika", f"/el/about/#{m['slug']}")
+    exact = len(redirects) // 2
+    for src, dst in PATTERN_REDIRECTS:
+        redirects.append({"source": src, "destination": dst, "permanent": True})
     config = {
         "$schema": "https://openapi.vercel.sh/vercel.json",
         "buildCommand": "",
@@ -593,7 +609,7 @@ def build_vercel_json():
         ],
     }
     open(os.path.join(ROOT, "vercel.json"), "w", encoding="utf8", newline="\n").write(json.dumps(config, indent=2, ensure_ascii=False) + "\n")
-    return len(redirects) // 2
+    return exact + len(PATTERN_REDIRECTS)
 
 
 def main():

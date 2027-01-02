@@ -51,7 +51,7 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
 - [x] Pages: Home, About (team with bio dialogs), Projects, Paths of Memory, News, Gallery, Support, Contact, 404 — EN + EL
 - [x] Responsive WebP images, lightbox galleries, mobile menu, scroll reveals, copy-IBAN buttons
 - [x] SEO: titles, descriptions, canonical, hreflang EN/EL, Open Graph, sitemap.xml, robots.txt
-- [x] `vercel.json` with 62 redirects from old WordPress URLs + caching/security headers
+- [x] `vercel.json` with 72 redirects from old WordPress URLs + caching/security headers
 - [x] Link checker passes (0 broken references); checked in browser at desktop and mobile widths
 - [x] Headquarters moved to Imbros, Sfakia: EN/EL contact details, footer, contact-page descriptions and exact map pin updated (35.254742, 24.172026).
 - [x] Paths of Memory post for the Halepa web app (`halepa-paths-of-memory-app`, EN + EL), adapted from the
@@ -81,9 +81,7 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
 
 **Next steps now that the site is live**
 - [x] Domain `culturalmemory.gr` (+ `www`) connected to Vercel and DNS switched at Hostinger (2026-12-30).
-- [ ] Check that Hostinger's nameservers have stopped returning the deleted `AAAA` record:
-      `nslookup -type=AAAA culturalmemory.gr ns1.dns-parking.com` (and `ns2`). On 2026-12-30 they still returned
-      it at times, which can send some visitors to the old WordPress site. If it persists, ask Hostinger support.
+- [x] Old `AAAA` record gone from Hostinger's nameservers and public DNS (checked 2026-12-30).
 - [ ] Back up the old WordPress site, then cancel only its hosting once the new site has run well for a few weeks.
 - [ ] Submit `https://culturalmemory.gr/sitemap.xml` in Google Search Console.
 - [ ] Contact form: create a Formspree form (or similar) and paste the endpoint into
@@ -149,3 +147,6 @@ Hosted on Vercel from GitHub; no build step on Vercel — `public/` is committed
 - **2026-12-30** — Site went live on https://culturalmemory.gr: domain added in Vercel, DNS records changed at
   Hostinger, GitHub repo made public so collaborators' commits can deploy on Vercel's free plan. Checked: EN/EL home
   pages, sitemap, HTTPS, and the `www` and `http://` redirects.
+- **2026-12-30** — Fixed old WordPress addresses that returned 404, first noticed from Google: `/el/home-ελληνικά/` failed because
+  the redirect used lowercase percent-encoding. Added `PATTERN_REDIRECTS` in `tools/build.py` plus redirects for nested
+  categories, `/dt_team/` and `/product-category/self-guided-apps/` (72 redirects in total).
